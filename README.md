@@ -1,7 +1,5 @@
 # 🎓 Manajemen Siswa - Laravel CRUD
 
-![Banner](.github/images/manajemen_siswa_banner.png)
-
 Sistem Manajemen Siswa komprehensif yang dibangun menggunakan **Laravel 12**, **Tailwind CSS**, dan **Vite**. Proyek ini mencakup sistem CRUD yang tangguh untuk mengelola data siswa, data master kota dan jurusan, serta fitur ekspor laporan ke format PDF dan Excel.
 
 ## 🚀 Fitur Utama
